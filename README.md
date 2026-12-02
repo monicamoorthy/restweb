@@ -569,18 +569,20 @@ body {
 
 ## OUTPUT:
 Nomad Kitchen | Administration
-![alt text](<Screenshot 2026-12-02 223854.png>)<br><br>
-![alt text](<Screenshot 2026-12-02 223844.png>)<br><br><br>
+![alt text](<Screenshot 2026-12-02 223844.png>)<br><br>
+![alt text](<Screenshot 2026-12-02 223854.png>)<br><br><br>
 
 Nomad Kitchen | Contact Us
 ![alt text](<Screenshot 2026-12-02 224137.png>)<br><br><br>
 
 Nomad Kitchen | Home
-![alt text](<Screenshot 2026-12-02 224425.png>)<br><br>
-![alt text](<Screenshot 2026-12-02 224357.png>)<br><br><br>
+![alt text](<Screenshot 2026-12-02 224357.png>)<br><br>
+![alt text](<Screenshot 2026-12-02 224425.png>)<br><br><br>
 
 Nomad Kitchen | Menu
-![alt text](<Screenshot 2026-12-02 224617.png>)<br><br>![alt text](<Screenshot 2026-12-02 224553.png>)<br>![alt text](<Screenshot 2026-12-02 224608.png>)<br><br><br>
+![alt text](<Screenshot 2026-12-02 224553.png>)<br><br>
+![alt text](<Screenshot 2026-12-02 224608.png>)<br><br>
+![alt text](<Screenshot 2026-12-02 224617.png>)<br><br><br>
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
