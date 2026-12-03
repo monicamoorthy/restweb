@@ -280,7 +280,7 @@ body {
 .feature-card img {
     width: 100%;
     height: 190px;
-    object-fit: cover;
+    object-fit: contain;
     border-radius: 4px;
 }
 
@@ -342,7 +342,7 @@ body {
 .food-card img {
     width: 100%;
     height: 190px;
-    object-fit: cover;
+    object-fit: contain;
     display: block;
 }
 
@@ -384,7 +384,7 @@ body {
 .team-card img {
     width: 100%;
     height: 230px;
-    object-fit: cover;
+    object-fit: contain;
     border-radius: 10px;
 }
 
@@ -553,6 +553,7 @@ body {
 
     .hero h1 {
         font-size: 37px;
+overflow:visible;
     }
 
     .page-heading h1 {
